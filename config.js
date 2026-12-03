@@ -1,6 +1,6 @@
 /* ÚNICO arquivo para editar contatos, preço e projetos. */
 window.SITE = {
-  whatsapp: "5511969466069",            // DDI+DDD+número, só dígitos
+  whatsapp: "5511927420709",            // DDI+DDD+número, só dígitos
   instagram: "",                        // Cole o link do Instagram aqui quando existir; vazio = link oculto
   email: "",                            // Cole o e-mail aqui; vazio = link oculto
   plan: { price: "29,99", period: "mês", label: "a partir de",
